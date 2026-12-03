@@ -1,0 +1,9 @@
+@model EquipmentLoan.ViewModels.EquipmentListViewModel
+
+<h2>@ViewData["Title"]</h2>
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3">
+    @foreach (var item in Model.Items)
+    {
+        <partial name="_EquipmentCard" model="item" />
+    }
+</div>

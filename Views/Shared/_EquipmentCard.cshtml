@@ -1,0 +1,17 @@
+@model EquipmentLoan.Models.Equipment
+
+<div class="col">
+    <div class="card h-100 shadow-sm">
+        <div class="card-body">
+            <h5 class="card-title">@Model.Name</h5>
+            <p class="card-text text-muted">@Model.CategoryName</p>
+            <span class="badge @(Model.IsAvailable ? "bg-success" : "bg-danger")">
+                @(Model.IsAvailable ? "ว่าง" : "ถูกยืม")
+            </span>
+        </div>
+        <div class="card-footer bg-transparent">
+            <a asp-controller="Equipment" asp-action="Details" asp-route-id="@Model.Id"
+               class="btn btn-sm btn-outline-primary">ดูรายละเอียด</a>
+        </div>
+    </div>
+</div>
